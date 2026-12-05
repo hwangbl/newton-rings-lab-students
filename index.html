@@ -4,7 +4,7 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="牛顿环交互实验室：实验预习、真实仪器照片、等厚干涉模拟、单向读数训练与实验数据处理。">
 <meta name="theme-color" content="#10405c"><title>牛顿环 · 交互实验室</title>
-<link rel="stylesheet" href="application.895ce48c84fd.min.css">
+<link rel="stylesheet" href="application.369f4ba6f456.min.css">
 <script async src="https://hwangbl.github.io/college-experimental-physics-lab-student/standalone-analytics.js" referrerpolicy="no-referrer"></script>
 </head>
 <body>
@@ -74,8 +74,28 @@
 
  <section id="view-instruments" class="view">
   <div class="page-kicker">03 ／ INSTRUMENTS</div><div class="section-heading"><div><h1>认识仪器</h1><p>先认清每个部件，再走上实验台。</p></div><button class="outline-button mark-done" data-done="instruments">✓ 标记已学习</button></div>
-  <div id="instrumentArea"></div>
+  <nav class="apparatus-jumps" aria-label="仪器学习内容">
+    <button class="outline-button" data-scroll-to="modelWorkspace">操作三维仪器</button>
+    <button class="outline-button" data-scroll-to="apparatusLesson">观看实验微视频</button>
+    <button class="outline-button" data-scroll-to="instrumentArea">查看部件照片</button>
+  </nav>
   <div id="modelWorkspace"></div>
+  <section class="panel apparatus-lesson" id="apparatusLesson" aria-labelledby="apparatusLessonTitle">
+    <h2 id="apparatusLessonTitle">牛顿环实验微视频</h2>
+    <video id="apparatusVideo" controls playsinline preload="none" poster="assets/apparatus-lesson.webp" aria-label="牛顿环实验微视频，含 Blender 仪器操作演示">
+      <source src="assets/apparatus-lesson.mp4" type="video/mp4">
+      <track src="assets/apparatus-lesson.zh.vtt" kind="captions" srclang="zh" label="中文">
+      <a href="assets/apparatus-lesson.mp4">打开实验微视频</a>
+    </video>
+    <div class="lesson-chapters" aria-label="跳至仪器操作">
+      <button class="outline-button" data-lesson-time="109.21">01:49 照明光路</button>
+      <button class="outline-button" data-lesson-time="124.04">02:04 物镜调焦</button>
+      <button class="outline-button" data-lesson-time="131.87">02:12 横向移轴</button>
+      <button class="outline-button" data-lesson-time="146.91">02:27 主尺与鼓轮</button>
+      <button class="outline-button" data-lesson-time="167.39">02:47 换向空程</button>
+    </div>
+  </section>
+  <div id="instrumentArea"></div>
   <div class="panel reading-panel"><div class="panel-top"><h2>练习一次显微镜读数</h2><span>主尺 + 鼓轮 · 课件示例</span></div><div class="reading-layout"><div><div class="reading-visual"><svg viewBox="0 0 520 280" role="img" aria-label="主尺指针位于25与26之间的25.367位置，鼓轮基准线位于36与37之间的36.7格"><text x="10" y="14" font-size="12">完整主尺 / mm · 每格 1 mm</text><rect x="15" y="28" width="490" height="63" rx="2" fill="#dce3e8"/><path d="M50 30V56" stroke="#435d78"/><text x="50" y="78" text-anchor="middle" font-size="14">0</text><path d="M58.4 30V42" stroke="#435d78"/><path d="M66.8 30V42" stroke="#435d78"/><path d="M75.2 30V42" stroke="#435d78"/><path d="M83.6 30V42" stroke="#435d78"/><path d="M92 30V49" stroke="#435d78"/><path d="M100.4 30V42" stroke="#435d78"/><path d="M108.8 30V42" stroke="#435d78"/><path d="M117.2 30V42" stroke="#435d78"/><path d="M125.6 30V42" stroke="#435d78"/><path d="M134 30V56" stroke="#435d78"/><text x="134" y="78" text-anchor="middle" font-size="14">10</text><path d="M142.4 30V42" stroke="#435d78"/><path d="M150.8 30V42" stroke="#435d78"/><path d="M159.2 30V42" stroke="#435d78"/><path d="M167.6 30V42" stroke="#435d78"/><path d="M176 30V49" stroke="#435d78"/><path d="M184.4 30V42" stroke="#435d78"/><path d="M192.8 30V42" stroke="#435d78"/><path d="M201.2 30V42" stroke="#435d78"/><path d="M209.6 30V42" stroke="#435d78"/><path d="M218 30V56" stroke="#435d78"/><text x="218" y="78" text-anchor="middle" font-size="14">20</text><path d="M226.4 30V42" stroke="#435d78"/><path d="M234.8 30V42" stroke="#435d78"/><path d="M243.2 30V42" stroke="#435d78"/><path d="M251.6 30V42" stroke="#435d78"/><path d="M260 30V49" stroke="#435d78"/><path d="M268.4 30V42" stroke="#435d78"/><path d="M276.8 30V42" stroke="#435d78"/><path d="M285.2 30V42" stroke="#435d78"/><path d="M293.6 30V42" stroke="#435d78"/><path d="M302 30V56" stroke="#435d78"/><text x="302" y="78" text-anchor="middle" font-size="14">30</text><path d="M310.4 30V42" stroke="#435d78"/><path d="M318.8 30V42" stroke="#435d78"/><path d="M327.2 30V42" stroke="#435d78"/><path d="M335.6 30V42" stroke="#435d78"/><path d="M344 30V49" stroke="#435d78"/><path d="M352.4 30V42" stroke="#435d78"/><path d="M360.8 30V42" stroke="#435d78"/><path d="M369.2 30V42" stroke="#435d78"/><path d="M377.6 30V42" stroke="#435d78"/><path d="M386 30V56" stroke="#435d78"/><text x="386" y="78" text-anchor="middle" font-size="14">40</text><path d="M394.4 30V42" stroke="#435d78"/><path d="M402.8 30V42" stroke="#435d78"/><path d="M411.2 30V42" stroke="#435d78"/><path d="M419.6 30V42" stroke="#435d78"/><path d="M428 30V49" stroke="#435d78"/><path d="M436.4 30V42" stroke="#435d78"/><path d="M444.8 30V42" stroke="#435d78"/><path d="M453.2 30V42" stroke="#435d78"/><path d="M461.6 30V42" stroke="#435d78"/><path d="M470 30V56" stroke="#435d78"/><text x="470" y="78" text-anchor="middle" font-size="14">50</text><path d="M251.08280000000002 18H275.0828L271.0828 29H255.08280000000002Z" fill="#a9b6c0"/><path d="M263.0828 18V56" stroke="#b87820" stroke-width="2"/><g transform="translate(0 100)"><text x="10" y="13" font-size="12">主尺局部放大 / mm</text><path d="M20 50H505" stroke="#657d98"/><path d="M60 25V50" stroke="#657d98"/><text x="60" y="68" text-anchor="middle" font-size="14">23</text><path d="M160 25V50" stroke="#657d98"/><text x="160" y="68" text-anchor="middle" font-size="14">24</text><path d="M260 25V50" stroke="#657d98"/><text x="260" y="68" text-anchor="middle" font-size="14">25</text><path d="M360 25V50" stroke="#657d98"/><text x="360" y="68" text-anchor="middle" font-size="14">26</text><path d="M460 25V50" stroke="#657d98"/><text x="460" y="68" text-anchor="middle" font-size="14">27</text><path d="M296.7 20V53" stroke="#b87820" stroke-width="2"/><text x="10" y="103" font-size="12">鼓轮 / 格</text><path d="M20 140H505" stroke="#657d98"/><path d="M40 115V140" stroke="#657d98"/><text x="40" y="158" text-anchor="middle" font-size="14">34</text><path d="M128 115V140" stroke="#657d98"/><text x="128" y="158" text-anchor="middle" font-size="14">35</text><path d="M216 115V140" stroke="#657d98"/><text x="216" y="158" text-anchor="middle" font-size="14">36</text><path d="M304 115V140" stroke="#657d98"/><text x="304" y="158" text-anchor="middle" font-size="14">37</text><path d="M392 115V140" stroke="#657d98"/><text x="392" y="158" text-anchor="middle" font-size="14">38</text><path d="M480 115V140" stroke="#657d98"/><text x="480" y="158" text-anchor="middle" font-size="14">39</text><path d="M277.6 110V143" stroke="#b87820" stroke-width="2"/></g></svg><p>主尺 25 mm　鼓轮 36.7 × 0.01 mm</p></div><div class="caption">读数示意；实际标尺请查看上方课件照片</div></div><div><h3>将两部分相加</h3><p>主尺每格 1 mm，鼓轮每格 0.01 mm，估读至 0.001 mm。请填入读数：</p><form id="readingForm" class="inline-form"><label class="sr-only" for="readingAnswer">读数，单位毫米</label><input id="readingAnswer" type="number" step=".001" placeholder="例如 25.000" required><span>mm</span><button class="primary-button">检查</button></form><div id="readingFeedback" class="feedback" aria-live="polite"></div><p class="muted">课件同时给出估读误差 0.002 mm、分辨率 0.001 mm；数据处理中的仪器误差限采用课件指定值，不将分辨率直接等同于误差限。</p></div></div></div>
   <div class="notice"><b>调节前记住</b><span>物镜从低向高调焦，避免碰撞光学元件；测量时保持同一方向移动；不要用手触摸光学表面。</span></div>
  </section>
@@ -97,6 +117,8 @@
 <dialog id="helpDialog"><div class="dialog-head"><h2>使用指南</h2><button class="icon-button close-dialog" aria-label="关闭">×</button></div><ol class="help-list"><li>在“干涉原理”中改变 R、λ 和中心间隙，观察条纹变化。</li><li>在“认识仪器”中点击真实照片的标记，了解部件与操作方法。</li><li>按“操作训练”的步骤调节，完成 12 次单向读数并送入数据处理。</li><li>在“数据处理”中录入或导入自己的读数，比较逐差法和线性拟合结果，检查不确定度计算。</li><li>在“图像分析”中上传照片，自动提取环心和暗环；标定后可送入数据处理。完成“预习自测”并阅读解析。进度和读数保存在当前浏览器，可导出 CSV 留存。</li></ol><p class="muted">可直接打开本地 index.html；在线版本建议使用现代浏览器。仿真与示例均作教学用途，不代替实际实验。</p></dialog>
 <div id="toast" role="status"></div>
 
-<script src="application.1db1070d0500.min.js"></script>
+
+
+<script src="application.80e136255809.min.js"></script>
 </body></html>
 
